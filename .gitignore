@@ -2,3 +2,6 @@ BLE_v2/build/
 .vscode/
 ble_bleak/venv/
 ble_server/venv/
+ble_server/.env
+csv_client/venv/
+csv_client/*.csv
