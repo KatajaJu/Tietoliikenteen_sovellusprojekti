@@ -4,7 +4,7 @@ from bleak import BleakClient, BleakScanner
 
 DEVICE_NAME = "MY_LBS2_VIM"
 CHARACTERISTIC_UUID = "00001526-1212-efde-1523-785feabcd123"
-SERVER_URL = "http://127.0.0.1:5000/data"
+SERVER_URL = "http://172.20.241.118:5000/data"
 GROUP_ID = 9
 
 async def send_to_server(session, data, mac):
@@ -120,3 +120,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+

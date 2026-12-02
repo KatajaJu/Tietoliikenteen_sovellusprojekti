@@ -1,8 +1,8 @@
 import asyncio
 from bleak import BleakClient
 
-address = "DA:68:47:B5:26:F0"
-MODEL_NBR_UUID = "00002a05-0000-1000-8000-00805f9b34fb"
+address = "C1:4F:AD:38:4C:0B"
+MODEL_NBR_UUID = "2A04"
 
 async def main(address):
     async with BleakClient(address) as client:
