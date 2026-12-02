@@ -1,4 +1,6 @@
 BLE_v2/build/
 .vscode/
+confusion_matrix/build/
 ble_bleak/venv/
 ble_server/venv/
+.env
