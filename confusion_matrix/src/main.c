@@ -16,7 +16,7 @@
 #include <zephyr/devicetree.h>
 
 #include "confusion.h"
-
+#include "random_forest_model.h"
 
 
 #define USER_LED1         	 	DK_LED1
@@ -31,6 +31,8 @@
 
 #define DEBUG 0  // 0 = changes direction when button 3 is pressed
                  // 1 = fake 100 measurements done to each 6 directions when 3 pressed.
+#define forest 1 // 0 = normal confusion matrix when button 3 pressed.
+				 // 1 = random forest measurement when button 3 pressed.
 static int direction = -1;	// 0 = x direction high
 							// 1 = x directon low	
 							// 2 = y direction high
@@ -103,10 +105,18 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 		printk("button 4 down, one meas and classification with current direction =%d\n",direction);
 		for (int i = 0; i < 100; i++)
 		{
-			makeOneClassificationAndUpdateConfusionMatrix(direction);
+			if (forest == 0){
+				makeOneClassificationAndUpdateConfusionMatrix(direction);
+				k_sleep(K_MSEC(10));
+			}
+			else{
+			  	random_forest(direction);
+				k_sleep(K_MSEC(10));
+
+			}
 		}
 		printConfusionMatrix();
-	}		
+	}
 }
 
 

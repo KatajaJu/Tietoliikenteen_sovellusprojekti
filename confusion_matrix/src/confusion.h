@@ -7,6 +7,7 @@ void makeHundredFakeClassifications(void);
 void makeOneClassificationAndUpdateConfusionMatrix(int);
 int calculateDistanceToAllCentrePointsAndSelectWinner(int,int,int);
 void resetConfusionMatrix(void);
+void random_forest(int);
 
 
 #endif
