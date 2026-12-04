@@ -4,3 +4,5 @@ confusion_matrix/build/
 ble_bleak/venv/
 ble_server/venv/
 .env
+ble_server/.env
+csv_client/measurement_group_9.csv
