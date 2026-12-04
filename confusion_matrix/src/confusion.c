@@ -3,6 +3,7 @@
 #include "confusion.h"
 #include "adc.h"
 #include "keskipisteet.h"
+#include "random_forest_model.h"
 
 /* 
   K-means algorithm should provide 6 center points with
@@ -126,3 +127,13 @@ void resetConfusionMatrix(void)
 	}
 }
 
+void random_forest(int direction)
+{
+   struct Measurement m = readADCValue();
+   m.x = (double)m.x;
+   m.y = (double)m.y;
+   m.z = (double)m.z;
+   double xyz[3] = {m.x,m.y,m.z};
+   int tulos = rf_predict(xyz);
+   CM[direction][tulos]++;
+}
