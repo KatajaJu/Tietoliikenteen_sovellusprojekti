@@ -29,7 +29,7 @@ K means algorytmin avulla mittaus datasta arvotaan 6 keskipistettä. Varmistetaa
 
 ![image](Documents/pisteet.png)
 
-#Arkkitehtuurikuva
+# Arkkitehtuurikuva
 <!--
 Source - https://stackoverflow.com/q/41604263
 Posted by zjffdu, modified by community. See post 'Timeline' for change history
@@ -37,3 +37,6 @@ Retrieved 2026-10-29, License - CC BY-SA 4.0
 -->
 
 ![image](Documents/Drawing.png)
+
+# Confusion Matrix
+![image](draw_matrix/confusion_matrix.png)
