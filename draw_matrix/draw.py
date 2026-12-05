@@ -11,6 +11,7 @@ BAUDRATE = 115200
 
 labels = ['cp1', 'cp2', 'cp3', 'cp4', 'cp5', 'cp6']
 true_labels = ['x-y', 'x-a', 'y-y', 'y-a', 'z-y', 'z-a']
+predicted_labels = ['x-y', 'x-a', 'y-y', 'y-a', 'z-y', 'z-a']
 matrix_rows = []
 
 print(f"Listening on {PORT} for confusion matrix data...")
@@ -46,7 +47,7 @@ sns.heatmap(
     fmt='d',
     cmap='Blues',
     xticklabels=true_labels,
-    yticklabels=labels
+    yticklabels=predicted_labels
 )
 plt.xlabel('Predicted Label')
 plt.ylabel('True Label')
