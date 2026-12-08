@@ -39,4 +39,4 @@ Retrieved 2026-10-29, License - CC BY-SA 4.0
 ![image](Documents/Drawing.png)
 
 # Confusion Matrix
-![image](draw_matrix/confusion_matrix.png)
+![image](Documents/confusion_matrix.png)
