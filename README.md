@@ -41,4 +41,3 @@ K-mean algoritmin avulla saatujen keskipisteiden avulla voidaan toteuttaa konfuu
 
 ![image](Documents/confusion_matrix.png)
 
-# Posteri projektista
