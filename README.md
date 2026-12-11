@@ -42,6 +42,6 @@ K-mean algoritmin avulla saatuja keskipisteitä voidaan käyttää konfuusiomatr
 ![image](Documents/confusion_matrix.png)
 
 
-#Posteri projektista
+# Posteri projektista
 
 ![image](Documents/posteriR9.png)
